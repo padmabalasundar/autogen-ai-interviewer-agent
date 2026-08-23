@@ -216,7 +216,7 @@ autogen-ai-interviewer/
 |
 ├── app.py
 ├── README.md
-├── ui-screenshot.png
+├── ai-interviewer-agent-autogen.png
 ├── requirements.txt
 ├── .env
 └── .gitignore
@@ -250,7 +250,7 @@ This file must not be committed to GitHub.
 
 ## Prerequisites
 
--   Python 3.10 or later
+-   Python 3.11 or later
 -   OpenAI API key
 -   Git, if cloning the repository
 
@@ -261,7 +261,7 @@ A Python virtual environment is recommended.
 ### 1. Clone the repository
 
 ``` bash
-git clone <your-repository-url>
+git clone https://github.com/padmabalasundar/autogen-ai-interviewer-agent.git
 cd autogen-ai-interviewer
 ```
 
